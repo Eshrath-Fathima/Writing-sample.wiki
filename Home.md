@@ -1,3 +1,3 @@
 Welcome to the Writing-sample wiki!
 
-[eshratheee.rymec@gmail.com](mailto:eshratheee.rymec@gmail.com)
+[you can email to this link](mailto:eshratheee.rymec@gmail.com)
